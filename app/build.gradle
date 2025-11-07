@@ -1,0 +1,14 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.example.androidtt'
+    compileSdk 34 // <-- ADD THIS LINE
+
+    defaultConfig {
+        minSdkVersion 26
+        // It's also good practice to specify targetSdkVersion
+        targetSdk 34 // <-- ADD THIS LINE AS WELL
+        // ... other configurations
+    }
+    // ...
+}
